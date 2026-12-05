@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phonon PT</string>
+    <string name="settings_title">Configurações do Phonon PT</string>
+    <string name="about_text">Phonon PT para Android, versão 2.1.2.\n\nVozes neurais em português do Phonon (Gradium), funcionando sem internet.\n\nO modelo Phonon é da Gradium e está sob a licença CC BY-NC 4.0: uso não comercial, com atribuição. Veja o arquivo LICENCA_MODELO.txt que acompanha o código.\n\nEste app não coleta dados e não usa a internet.</string>
+</resources>

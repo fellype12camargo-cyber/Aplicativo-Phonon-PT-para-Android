@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PhononPT" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <item name="colorPrimary">#1F5F8B</item>
+        <item name="colorPrimaryDark">#164766</item>
+        <item name="colorAccent">#2E8BC0</item>
+    </style>
+</resources>

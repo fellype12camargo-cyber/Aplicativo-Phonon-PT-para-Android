@@ -1,0 +1,11 @@
+# ninja log v5
+13	388	8176821524006065	CMakeFiles/phonon_jni.dir/phonon_jni.c.o	b810656a6a578666
+1	426	8176821524407950	CMakeFiles/phonon_jni.dir/phonon_dsp.c.o	944531974fc09574
+426	624	8176821526493564	C:/Users/Fellype/OneDrive/Documents/PhononPT-Android/app/build/intermediates/cxx/RelWithDebInfo/175y582x/obj/armeabi-v7a/libphonon_jni.so	64d2314e61c0b80b
+5	347	8177959162565508	CMakeFiles/phonon_jni.dir/phonon_jni.c.o	b810656a6a578666
+348	605	8177959165177472	C:/Users/Fellype/OneDrive/Documents/PhononPT-Android/app/build/intermediates/cxx/RelWithDebInfo/175y582x/obj/armeabi-v7a/libphonon_jni.so	64d2314e61c0b80b
+4	488	8178631998427542	CMakeFiles/phonon_jni.dir/phonon_jni.c.o	b810656a6a578666
+490	801	8178632001620352	C:/Users/Fellype/OneDrive/Documents/PhononPT-Android/app/build/intermediates/cxx/RelWithDebInfo/175y582x/obj/armeabi-v7a/libphonon_jni.so	64d2314e61c0b80b
+22	455	8181363134088377	CMakeFiles/phonon_jni.dir/phonon_jni.c.o	b810656a6a578666
+9	469	8181363134103469	CMakeFiles/phonon_jni.dir/phonon_dsp.c.o	944531974fc09574
+469	810	8181363137716108	C:/Users/Fellype/OneDrive/Documents/PhononPT-Android/app/build/intermediates/cxx/RelWithDebInfo/175y582x/obj/armeabi-v7a/libphonon_jni.so	64d2314e61c0b80b

@@ -1,0 +1,11 @@
+.gradle/
+build/
+app/build/
+build_native/
+local.properties
+saida/
+app/src/main/jniLibs/
+app/src/main/assets/model/
+app/src/main/cpp/ptts.h
+*.iml
+.idea/

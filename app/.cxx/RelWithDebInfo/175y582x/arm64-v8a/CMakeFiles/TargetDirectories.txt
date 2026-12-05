@@ -1,0 +1,3 @@
+C:/Users/Fellype/OneDrive/Documents/PhononPT-Android/app/.cxx/RelWithDebInfo/175y582x/arm64-v8a/CMakeFiles/phonon_jni.dir
+C:/Users/Fellype/OneDrive/Documents/PhononPT-Android/app/.cxx/RelWithDebInfo/175y582x/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Fellype/OneDrive/Documents/PhononPT-Android/app/.cxx/RelWithDebInfo/175y582x/arm64-v8a/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,271 @@
+
+============================================================
+[1/6] Verificando o ambiente
+============================================================
+Data: 04/12/2026 22:10:47,53
+
+Microsoft Windows [versÆo 10.0.26300.10075]
+Arquitetura: AMD64
+Pasta: C:\Users\Fellype\OneDrive\Documents\PhononPT-Android
+Usuario: Fellype
+
+--- Programas encontrados no PATH ---
+[git]
+C:\Program Files\Git\cmd\git.exe
+[bash]
+INFORMA€åES: nÆo foi poss¡vel localizar arquivos para o(s) padrÆo(äes) especificado(s).
+[cargo]
+C:\Users\Fellype\.cargo\bin\cargo.exe
+C:\Program Files\Rust stable MSVC 1.100\bin\cargo.exe
+[rustup]
+C:\Users\Fellype\.cargo\bin\rustup.exe
+[rustc]
+C:\Users\Fellype\.cargo\bin\rustc.exe
+C:\Program Files\Rust stable MSVC 1.100\bin\rustc.exe
+[link]
+INFORMA€åES: nÆo foi poss¡vel localizar arquivos para o(s) padrÆo(äes) especificado(s).
+[cl]
+INFORMA€åES: nÆo foi poss¡vel localizar arquivos para o(s) padrÆo(äes) especificado(s).
+[java]
+C:\Program Files\Microsoft\jdk-21.0.13.103-hotspot\bin\java.exe
+
+--- Rust ---
+rustup 1.29.3 (edbc831ce 2026-11-02)
+info: This is the version for the rustup toolchain manager, not the rustc compiler.
+info: the currently active `rustc` version is `rustc 1.100.1 (20ddd0171 2026-11-25)`
+Default host: x86_64-pc-windows-msvc
+rustup home:  C:\Users\Fellype\.rustup
+
+installed toolchains
+--------------------
+stable-x86_64-pc-windows-gnu
+stable-x86_64-pc-windows-msvc (active, default)
+
+active toolchain
+----------------
+name: stable-x86_64-pc-windows-msvc
+active because: it's the default toolchain
+installed targets:
+  x86_64-pc-windows-msvc
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-pc-windows-msvc
+release: 1.100.1
+LLVM version: 23.1.5
+
+--- Visual Studio (parte de C++ usada pelo Rust) ---
+vswhere: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe
+C++ do Visual Studio nao encontrado: usando o Rust GNU, que nao precisa dele.
+info: syncing channel updates for stable-x86_64-pc-windows-gnu
+
+  stable-x86_64-pc-windows-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+
+info: checking for self-update (current version: 1.29.3)
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-pc-windows-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+
+============================================================
+[2/6] Procurando o Android SDK e o NDK
+============================================================
+SDK: C:\Users\Fellype\AppData\Local\Android\Sdk
+Pastas do SDK:
+.downloadIntermediates
+.knownPackages
+.sdk
+.temp
+build-tools
+cmake
+cmdline-tools
+emulator
+environments
+licenses
+ndk
+platform-tools
+platforms
+sources
+system-images
+Versoes de NDK instaladas:
+30.0.16248370
+NDK: C:\Users\Fellype\AppData\Local\Android\Sdk\ndk\30.0.16248370
+JAVA_HOME: C:\Program Files\Microsoft\jdk-21.0.13.103-hotspot\
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Microsoft-16142612 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Microsoft-16142612 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+
+============================================================
+[3/6] Procurando o Git Bash e o Rust
+============================================================
+Git Bash: C:\Program Files\Git\bin\bash.exe
+Rust OK.
+
+============================================================
+[4/6] Compilando a biblioteca do Phonon (a parte mais demorada)
+============================================================
+Bibliotecas do Phonon ja compiladas. Apague app\src\main\jniLibs para recompilar.
+
+============================================================
+[5/6] Copiando o modelo em portugues
+============================================================
+Modelo ja esta no projeto.
+Baixando os nomes de emojis do Unicode CLDR...
+OK: annotations-pt.xml
+OK: annotationsDerived-pt.xml
+
+============================================================
+[6/6] Gerando o APK (Gradle)
+============================================================
+Java usado pelo Gradle: C:\Program Files\Microsoft\jdk-21.0.13.103-hotspot
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Microsoft-16142612 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Microsoft-16142612 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+Versao do NDK: 30.0.16248370
+Starting a Gradle Daemon, 2 incompatible and 1 stopped Daemons could not be reused, use --status for details
+> Task :app:buildKotlinToolingMetadata UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:packageReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :app:parseReleaseLocalResources
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:mergeReleaseResources
+
+> Task :app:configureCMakeRelWithDebInfo[arm64-v8a]
+[CXX5304] This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[CXX5304] This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+
+> Task :app:buildCMakeRelWithDebInfo[arm64-v8a]
+> Task :app:configureCMakeRelWithDebInfo[armeabi-v7a]
+> Task :app:buildCMakeRelWithDebInfo[armeabi-v7a]
+> Task :app:configureCMakeRelWithDebInfo[x86]
+> Task :app:buildCMakeRelWithDebInfo[x86]
+> Task :app:configureCMakeRelWithDebInfo[x86_64]
+> Task :app:buildCMakeRelWithDebInfo[x86_64]
+> Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :app:processReleaseManifestForPackage
+> Task :app:mergeReleaseNativeLibs
+> Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :app:mergeReleaseArtProfile UP-TO-DATE
+> Task :app:mergeReleaseStartupProfile UP-TO-DATE
+> Task :app:mergeReleaseShaders UP-TO-DATE
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseAssets UP-TO-DATE
+> Task :app:compressReleaseAssets UP-TO-DATE
+> Task :app:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :app:stripReleaseDebugSymbols
+> Task :app:collectReleaseDependencies UP-TO-DATE
+> Task :app:sdkReleaseDependencyData UP-TO-DATE
+> Task :app:validateSigningRelease UP-TO-DATE
+> Task :app:writeReleaseAppMetadata UP-TO-DATE
+> Task :app:writeReleaseSigningConfigVersions UP-TO-DATE
+> Task :app:extractReleaseNativeSymbolTables
+> Task :app:mergeReleaseNativeDebugMetadata
+> Task :app:processReleaseResources
+> Task :app:convertLinkedResourcesToProtoRelease
+
+> Task :app:compileReleaseKotlin
+w: file:///C:/Users/Fellype/OneDrive/Documents/PhononPT-Android/app/src/main/java/com/phononpt/tts/PhononTtsService.kt:366:81 'static field KEY_FEATURE_EMBEDDED_SYNTHESIS: String' is deprecated. Deprecated in Java.
+w: file:///C:/Users/Fellype/OneDrive/Documents/PhononPT-Android/app/src/main/java/com/phononpt/tts/PhononTtsService.kt:414:57 'val text: String!' is deprecated. Deprecated in Java.
+
+> Task :app:compileReleaseJavaWithJavac NO-SOURCE
+> Task :app:generateReleaseLintVitalReportModel
+> Task :app:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :app:processReleaseJavaRes
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:mergeReleaseJavaResource
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:minifyReleaseWithR8
+> Task :app:compileReleaseArtProfile
+> Task :app:shrinkReleaseRes
+> Task :app:convertShrunkResourcesToBinaryRelease
+> Task :app:optimizeReleaseResources
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalRelease
+> Task :app:assembleRelease
+
+BUILD SUCCESSFUL in 2m 56s
+58 actionable tasks: 38 executed, 20 up-to-date
+app\build\outputs\apk\release\app-arm64-v8a-release.apk
+app\build\outputs\apk\release\app-armeabi-v7a-release.apk
+app\build\outputs\apk\release\app-universal-release.apk
+app\build\outputs\apk\release\app-x86-release.apk
+app\build\outputs\apk\release\app-x86_64-release.apk
+        5 arquivo(s) copiado(s).
+
+===== VERIFICACAO DOS APKs =====
+build-tools: C:\Users\Fellype\AppData\Local\Android\Sdk\build-tools\36.0.0
+
+--- app-arm64-v8a-release.apk  tamanho: 216655355 bytes
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 8de81f9c3473779dfcc38951505b65b89d694f2b9536e3152aa729462e0e2379
+Signer #1 certificate SHA-1 digest: 1399ce54d163f71ec0228789f20a7e891b8d3bbe
+Signer #1 certificate MD5 digest: cfb56622b599cad713abdee08fd7f1d9
+alinhamento OK 
+package: name='com.phononpt.tts' versionCode='212' versionName='2.1.2' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+sdkVersion:'24'
+targetSdkVersion:'35'
+native-code: 'arm64-v8a'
+
+--- app-armeabi-v7a-release.apk  tamanho: 205881616 bytes
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 8de81f9c3473779dfcc38951505b65b89d694f2b9536e3152aa729462e0e2379
+Signer #1 certificate SHA-1 digest: 1399ce54d163f71ec0228789f20a7e891b8d3bbe
+Signer #1 certificate MD5 digest: cfb56622b599cad713abdee08fd7f1d9
+alinhamento OK 
+package: name='com.phononpt.tts' versionCode='212' versionName='2.1.2' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+sdkVersion:'24'
+targetSdkVersion:'35'
+native-code: 'armeabi-v7a'
+
+--- app-universal-release.apk  tamanho: 239917271 bytes
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 8de81f9c3473779dfcc38951505b65b89d694f2b9536e3152aa729462e0e2379
+Signer #1 certificate SHA-1 digest: 1399ce54d163f71ec0228789f20a7e891b8d3bbe
+Signer #1 certificate MD5 digest: cfb56622b599cad713abdee08fd7f1d9
+alinhamento OK 
+package: name='com.phononpt.tts' versionCode='212' versionName='2.1.2' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+sdkVersion:'24'
+targetSdkVersion:'35'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+
+--- app-x86-release.apk  tamanho: 210148148 bytes
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 8de81f9c3473779dfcc38951505b65b89d694f2b9536e3152aa729462e0e2379
+Signer #1 certificate SHA-1 digest: 1399ce54d163f71ec0228789f20a7e891b8d3bbe
+Signer #1 certificate MD5 digest: cfb56622b599cad713abdee08fd7f1d9
+alinhamento OK 
+package: name='com.phononpt.tts' versionCode='212' versionName='2.1.2' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+sdkVersion:'24'
+targetSdkVersion:'35'
+native-code: 'x86'
+
+--- app-x86_64-release.apk  tamanho: 209999566 bytes
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 8de81f9c3473779dfcc38951505b65b89d694f2b9536e3152aa729462e0e2379
+Signer #1 certificate SHA-1 digest: 1399ce54d163f71ec0228789f20a7e891b8d3bbe
+Signer #1 certificate MD5 digest: cfb56622b599cad713abdee08fd7f1d9
+alinhamento OK 
+package: name='com.phononpt.tts' versionCode='212' versionName='2.1.2' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+sdkVersion:'24'
+targetSdkVersion:'35'
+native-code: 'x86_64'
+===== FIM DA VERIFICACAO =====
+BUILD CONCLUIDO COM SUCESSO.
